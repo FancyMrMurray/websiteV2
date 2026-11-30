@@ -10,3 +10,13 @@
     font-size: calc(12pt + 0.7vw);
     outline: 5px solid rgb(60, 60, 60);
 }
+
+a {
+    color: #aaaaaa;
+    text-decoration: none;
+}
+
+a:hover, a:focus {
+    color: #cacaca;
+    text-decoration: none;
+}
