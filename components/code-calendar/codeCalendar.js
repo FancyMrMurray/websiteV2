@@ -4,7 +4,7 @@ const PROJECTS = [
     "REFACTORINGGGGG", "more ambient stuff...", "", "", "piecing together like 3 seperate projects into one", "ESS database config & linux stuff", "sound design and landing page for acousmatic pieces",
     "THE LITTLE GUYS ARE DONE", "", "refactoring classes mostly", "man... more refactoring", "new piece moreose", "bringing the whole project together", "helpers and classes cleanup",
     "standalone player", "finishing the player", "", "", "", "commenting/docs", "more docs... fahhhh",
-    "", "",
+    "", "working on the entry-point and some player updates",
 ]
 const GOOD_SOUND_URLS = [
     "https://media.murrayrobertsonmusic.com/coding-calendar/good_one.mp3",
