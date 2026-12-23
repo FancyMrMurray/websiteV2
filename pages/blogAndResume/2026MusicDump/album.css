@@ -1,0 +1,89 @@
+/* For the 2026 Music Dump - this is a horizontally spaced section with album art and link and whatnot */
+
+@font-face {
+    font-family: "paper-mono";
+    src: url(/assets/fonts/PaperMono[wght].woff2);
+}
+
+html, body {
+    font-family: "paper-mono";
+    font-weight: 300;
+    overflow-x: hidden;
+}
+
+a {
+    color: #00aafa;
+    box-sizing: border-box;
+    padding: 5px;
+    text-align: center;
+}
+
+a:hover, a:focus {
+    border: solid #cacafa 2px;
+    color: #cacafa;
+    text-decoration: none;
+    padding: 3px;
+}
+
+h1, h2, h3 {
+    margin: 0;
+}
+
+p {
+    margin: 0;
+    padding: 0;
+}
+
+img, .album__img {
+    display: block;
+    box-sizing: border-box;
+    min-width: 300px;
+    max-width: 500px;
+    aspect-ratio: 1 / 1;
+    height: auto;
+    object-fit: cover;
+
+    padding: 0;
+    margin-bottom: 10px;
+
+    border: 5px solid #fff;
+}
+
+.album {
+    display: flex;
+    flex-flow: row wrap;
+
+    box-sizing: border-box;
+    min-width: 100%;
+    justify-content: center;
+    margin: 30px 0 30px 0;
+    padding: 50px 1vw;
+
+    background-color: #1a1a1a;
+}
+
+.album__left {
+    display: flex;
+    flex: 1 1 0;
+    flex-flow: column nowrap;
+    align-items: center;
+    box-sizing: border-box;
+    margin: 20px;
+}
+
+.album__right {
+    display: flex;
+    flex: 4 4 0;
+    min-width: 400px;
+    flex-flow: column nowrap;
+    box-sizing: border-box;
+    margin: 20px;
+}
+
+.album__body {
+    width: auto;
+    min-width: 100px;
+    margin-top: 1rem;
+    text-wrap: balance;
+}
+
